@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# TODO: заміни домен
+Sitemap: https://TODO-domain.example/sitemap.xml
